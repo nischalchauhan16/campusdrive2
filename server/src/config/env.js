@@ -63,8 +63,16 @@ export function loadEnv() {
 
   const corsOrigins = corsRaw
     .split(',')
-    .map((s) => s.trim().replace(/\/+$/, ''))
-    .filter(Boolean);
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .map((s) => {
+      if (s === '*') return s;
+      try {
+        return new URL(s).origin;
+      } catch {
+        return s.replace(/\/+$/, '');
+      }
+    });
 
   return {
     nodeEnv,
