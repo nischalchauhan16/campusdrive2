@@ -4,7 +4,7 @@
 
 - **Project name:** CampusDrive
 - **Student name:** `<YOUR FULL NAME>`
-- **University roll number:** `<YOUR ROLL NUMBER>`
+- **University roll number:** `2500321530137`
 - **Problem chosen:** Problem 3 — CampusDrive (Cloud Hackathon 2026, Fundamental Cloud Computing `25VA302`)
 - **Summary (≤ 15 words):** Multi-tenant cloud file vault with quotas, versioning, deduplication, previews, and expiring share links.
 
@@ -140,8 +140,8 @@ npm run dev:client
 
 ## 7. Important Links
 
-- **Live demo (Frontend):** `<VERCEL_URL>`
-- **Backend `/health`:** `<RENDER_URL>/health`
+- **Live demo (Frontend):** https://nischalchauhan16.github.io/campusdrive2/
+- **Backend `/health`:** https://campusdrive2.onrender.com/health
 - **GitHub repository:** https://github.com/nischalchauhan16/campusdrive2
 - **Demo video (2–3 min):** `<UNLISTED_YOUTUBE_OR_DRIVE_URL>`
 
